@@ -1,0 +1,3823 @@
+{
+  "data": {
+    "users": [
+      {
+        "username": "admin",
+        "password": "$2a$10$pfe3cYAVpHEpEeg4M0ejDe8O8h3e324X8nTRakGSV.1emdbK5RS62",
+        "role": "hq",
+        "id": 1
+      },
+      {
+        "username": "store1",
+        "password": "$2a$10$24.Gf3Jo8rmcQ8lKnGAFjuaiTpFifLoaE1zLx9ZJ9pLXLtrOU.chC",
+        "role": "store",
+        "store_id": 1,
+        "id": 2
+      },
+      {
+        "username": "store2",
+        "password": "$2a$10$24.Gf3Jo8rmcQ8lKnGAFjuaiTpFifLoaE1zLx9ZJ9pLXLtrOU.chC",
+        "role": "store",
+        "store_id": 2,
+        "id": 3
+      },
+      {
+        "username": "store3",
+        "password": "$2a$10$24.Gf3Jo8rmcQ8lKnGAFjuaiTpFifLoaE1zLx9ZJ9pLXLtrOU.chC",
+        "role": "store",
+        "store_id": 3,
+        "id": 4
+      },
+      {
+        "username": "store4",
+        "password": "$2a$10$24.Gf3Jo8rmcQ8lKnGAFjuaiTpFifLoaE1zLx9ZJ9pLXLtrOU.chC",
+        "role": "store",
+        "store_id": 4,
+        "id": 5
+      }
+    ],
+    "stores": [
+      {
+        "name": "旗舰店",
+        "address": "北京市朝阳区建国路88号",
+        "business_hours": "08:00-22:00",
+        "manager_name": "张经理",
+        "manager_phone": "13800138001",
+        "region": "华北",
+        "status": "active",
+        "id": 1
+      },
+      {
+        "name": "中关村店",
+        "address": "北京市海淀区中关村大街1号",
+        "business_hours": "07:30-22:30",
+        "manager_name": "李店长",
+        "manager_phone": "13800138002",
+        "region": "华北",
+        "status": "active",
+        "id": 2
+      },
+      {
+        "name": "陆家嘴店",
+        "address": "上海市浦东新区陆家嘴环路1000号",
+        "business_hours": "07:00-23:00",
+        "manager_name": "王主管",
+        "manager_phone": "13800138003",
+        "region": "华东",
+        "status": "active",
+        "id": 3
+      },
+      {
+        "name": "天河城店",
+        "address": "广州市天河区天河路208号",
+        "business_hours": "08:00-22:30",
+        "manager_name": "陈店长",
+        "manager_phone": "13800138004",
+        "region": "华南",
+        "status": "active",
+        "id": 4
+      }
+    ],
+    "products": [
+      {
+        "name": "经典美式咖啡",
+        "category": "咖啡",
+        "base_price": 22,
+        "unit": "杯",
+        "description": "醇厚经典美式",
+        "max_discount_rate": 0.2,
+        "id": 1
+      },
+      {
+        "name": "拿铁咖啡",
+        "category": "咖啡",
+        "base_price": 28,
+        "unit": "杯",
+        "description": "丝滑拿铁",
+        "max_discount_rate": 0.2,
+        "id": 2
+      },
+      {
+        "name": "卡布奇诺",
+        "category": "咖啡",
+        "base_price": 28,
+        "unit": "杯",
+        "description": "绵密奶泡卡布奇诺",
+        "max_discount_rate": 0.2,
+        "id": 3
+      },
+      {
+        "name": "焦糖玛奇朵",
+        "category": "咖啡",
+        "base_price": 32,
+        "unit": "杯",
+        "description": "香甜焦糖玛奇朵",
+        "max_discount_rate": 0.15,
+        "id": 4
+      },
+      {
+        "name": "抹茶拿铁",
+        "category": "茶饮",
+        "base_price": 30,
+        "unit": "杯",
+        "description": "日式抹茶拿铁",
+        "max_discount_rate": 0.2,
+        "id": 5
+      },
+      {
+        "name": "芝士蛋糕",
+        "category": "甜点",
+        "base_price": 35,
+        "unit": "块",
+        "description": "浓郁芝士蛋糕",
+        "max_discount_rate": 0.1,
+        "id": 6
+      },
+      {
+        "name": "提拉米苏",
+        "category": "甜点",
+        "base_price": 38,
+        "unit": "块",
+        "description": "意式经典提拉米苏",
+        "max_discount_rate": 0.1,
+        "id": 7
+      },
+      {
+        "name": "可颂面包",
+        "category": "烘焙",
+        "base_price": 15,
+        "unit": "个",
+        "description": "酥脆法式可颂",
+        "max_discount_rate": 0.25,
+        "id": 8
+      }
+    ],
+    "store_products": [
+      {
+        "store_id": 1,
+        "product_id": 1,
+        "id": 1
+      },
+      {
+        "store_id": 1,
+        "product_id": 2,
+        "id": 2
+      },
+      {
+        "store_id": 1,
+        "product_id": 3,
+        "id": 3
+      },
+      {
+        "store_id": 1,
+        "product_id": 4,
+        "id": 4
+      },
+      {
+        "store_id": 1,
+        "product_id": 5,
+        "id": 5
+      },
+      {
+        "store_id": 1,
+        "product_id": 6,
+        "id": 6
+      },
+      {
+        "store_id": 1,
+        "product_id": 7,
+        "id": 7
+      },
+      {
+        "store_id": 1,
+        "product_id": 8,
+        "id": 8
+      },
+      {
+        "store_id": 2,
+        "product_id": 1,
+        "id": 9
+      },
+      {
+        "store_id": 2,
+        "product_id": 2,
+        "id": 10
+      },
+      {
+        "store_id": 2,
+        "product_id": 3,
+        "id": 11
+      },
+      {
+        "store_id": 2,
+        "product_id": 4,
+        "id": 12
+      },
+      {
+        "store_id": 2,
+        "product_id": 5,
+        "id": 13
+      },
+      {
+        "store_id": 2,
+        "product_id": 6,
+        "id": 14
+      },
+      {
+        "store_id": 2,
+        "product_id": 7,
+        "id": 15
+      },
+      {
+        "store_id": 2,
+        "product_id": 8,
+        "id": 16
+      },
+      {
+        "store_id": 3,
+        "product_id": 1,
+        "id": 17
+      },
+      {
+        "store_id": 3,
+        "product_id": 2,
+        "id": 18
+      },
+      {
+        "store_id": 3,
+        "product_id": 3,
+        "id": 19
+      },
+      {
+        "store_id": 3,
+        "product_id": 4,
+        "id": 20
+      },
+      {
+        "store_id": 3,
+        "product_id": 5,
+        "id": 21
+      },
+      {
+        "store_id": 3,
+        "product_id": 6,
+        "id": 22
+      },
+      {
+        "store_id": 3,
+        "product_id": 7,
+        "id": 23
+      },
+      {
+        "store_id": 3,
+        "product_id": 8,
+        "id": 24
+      },
+      {
+        "store_id": 4,
+        "product_id": 1,
+        "id": 25
+      },
+      {
+        "store_id": 4,
+        "product_id": 2,
+        "id": 26
+      },
+      {
+        "store_id": 4,
+        "product_id": 3,
+        "id": 27
+      },
+      {
+        "store_id": 4,
+        "product_id": 4,
+        "id": 28
+      },
+      {
+        "store_id": 4,
+        "product_id": 5,
+        "id": 29
+      },
+      {
+        "store_id": 4,
+        "product_id": 6,
+        "id": 30
+      },
+      {
+        "store_id": 4,
+        "product_id": 7,
+        "id": 31
+      },
+      {
+        "store_id": 4,
+        "product_id": 8,
+        "id": 32
+      }
+    ],
+    "inventory": [
+      {
+        "store_id": 1,
+        "product_id": 1,
+        "quantity": 30,
+        "warning_threshold": 15,
+        "id": 1
+      },
+      {
+        "store_id": 1,
+        "product_id": 2,
+        "quantity": 24,
+        "warning_threshold": 15,
+        "id": 2
+      },
+      {
+        "store_id": 1,
+        "product_id": 3,
+        "quantity": 25,
+        "warning_threshold": 15,
+        "id": 3
+      },
+      {
+        "store_id": 1,
+        "product_id": 4,
+        "quantity": 63,
+        "warning_threshold": 15,
+        "id": 4
+      },
+      {
+        "store_id": 1,
+        "product_id": 5,
+        "quantity": 92,
+        "warning_threshold": 15,
+        "id": 5
+      },
+      {
+        "store_id": 1,
+        "product_id": 6,
+        "quantity": 52,
+        "warning_threshold": 15,
+        "id": 6
+      },
+      {
+        "store_id": 1,
+        "product_id": 7,
+        "quantity": 94,
+        "warning_threshold": 15,
+        "id": 7
+      },
+      {
+        "store_id": 1,
+        "product_id": 8,
+        "quantity": 29,
+        "warning_threshold": 15,
+        "id": 8
+      },
+      {
+        "store_id": 2,
+        "product_id": 1,
+        "quantity": 44,
+        "warning_threshold": 15,
+        "id": 9
+      },
+      {
+        "store_id": 2,
+        "product_id": 2,
+        "quantity": 84,
+        "warning_threshold": 15,
+        "id": 10
+      },
+      {
+        "store_id": 2,
+        "product_id": 3,
+        "quantity": 80,
+        "warning_threshold": 15,
+        "id": 11
+      },
+      {
+        "store_id": 2,
+        "product_id": 4,
+        "quantity": 82,
+        "warning_threshold": 15,
+        "id": 12
+      },
+      {
+        "store_id": 2,
+        "product_id": 5,
+        "quantity": 71,
+        "warning_threshold": 15,
+        "id": 13
+      },
+      {
+        "store_id": 2,
+        "product_id": 6,
+        "quantity": 45,
+        "warning_threshold": 15,
+        "id": 14
+      },
+      {
+        "store_id": 2,
+        "product_id": 7,
+        "quantity": 79,
+        "warning_threshold": 15,
+        "id": 15
+      },
+      {
+        "store_id": 2,
+        "product_id": 8,
+        "quantity": 33,
+        "warning_threshold": 15,
+        "id": 16
+      },
+      {
+        "store_id": 3,
+        "product_id": 1,
+        "quantity": 66,
+        "warning_threshold": 15,
+        "id": 17
+      },
+      {
+        "store_id": 3,
+        "product_id": 2,
+        "quantity": 32,
+        "warning_threshold": 15,
+        "id": 18
+      },
+      {
+        "store_id": 3,
+        "product_id": 3,
+        "quantity": 93,
+        "warning_threshold": 15,
+        "id": 19
+      },
+      {
+        "store_id": 3,
+        "product_id": 4,
+        "quantity": 57,
+        "warning_threshold": 15,
+        "id": 20
+      },
+      {
+        "store_id": 3,
+        "product_id": 5,
+        "quantity": 66,
+        "warning_threshold": 15,
+        "id": 21
+      },
+      {
+        "store_id": 3,
+        "product_id": 6,
+        "quantity": 45,
+        "warning_threshold": 15,
+        "id": 22
+      },
+      {
+        "store_id": 3,
+        "product_id": 7,
+        "quantity": 44,
+        "warning_threshold": 15,
+        "id": 23
+      },
+      {
+        "store_id": 3,
+        "product_id": 8,
+        "quantity": 47,
+        "warning_threshold": 15,
+        "id": 24
+      },
+      {
+        "store_id": 4,
+        "product_id": 1,
+        "quantity": 66,
+        "warning_threshold": 15,
+        "id": 25
+      },
+      {
+        "store_id": 4,
+        "product_id": 2,
+        "quantity": 96,
+        "warning_threshold": 15,
+        "id": 26
+      },
+      {
+        "store_id": 4,
+        "product_id": 3,
+        "quantity": 45,
+        "warning_threshold": 15,
+        "id": 27
+      },
+      {
+        "store_id": 4,
+        "product_id": 4,
+        "quantity": 57,
+        "warning_threshold": 15,
+        "id": 28
+      },
+      {
+        "store_id": 4,
+        "product_id": 5,
+        "quantity": 83,
+        "warning_threshold": 15,
+        "id": 29
+      },
+      {
+        "store_id": 4,
+        "product_id": 6,
+        "quantity": 89,
+        "warning_threshold": 15,
+        "id": 30
+      },
+      {
+        "store_id": 4,
+        "product_id": 7,
+        "quantity": 57,
+        "warning_threshold": 15,
+        "id": 31
+      },
+      {
+        "store_id": 4,
+        "product_id": 8,
+        "quantity": 59,
+        "warning_threshold": 15,
+        "id": 32
+      }
+    ],
+    "orders": [
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606030000",
+        "customer_phone": "13834322894",
+        "total_amount": 75,
+        "status": "completed",
+        "created_at": "2026-06-03T01:35:06.888Z",
+        "id": 1
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606140001",
+        "customer_phone": "13812486087",
+        "total_amount": 123,
+        "status": "completed",
+        "created_at": "2026-06-14T01:35:06.890Z",
+        "id": 2
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605190002",
+        "customer_phone": "13880430039",
+        "total_amount": 82,
+        "status": "completed",
+        "created_at": "2026-05-19T01:35:06.891Z",
+        "id": 3
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606090003",
+        "customer_phone": "13880150770",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:06.892Z",
+        "id": 4
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606080004",
+        "customer_phone": "13875344399",
+        "total_amount": 47,
+        "status": "completed",
+        "created_at": "2026-06-08T01:35:06.893Z",
+        "id": 5
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605200005",
+        "customer_phone": "13816575558",
+        "total_amount": 132,
+        "status": "completed",
+        "created_at": "2026-05-20T01:35:06.894Z",
+        "id": 6
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605240006",
+        "customer_phone": "13811111006",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-05-24T01:35:06.895Z",
+        "id": 7
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606170007",
+        "customer_phone": "13819441387",
+        "total_amount": 79,
+        "status": "completed",
+        "created_at": "2026-06-17T01:35:06.896Z",
+        "id": 8
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606010008",
+        "customer_phone": "13862122067",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-06-01T01:35:06.897Z",
+        "id": 9
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606090009",
+        "customer_phone": "13830805552",
+        "total_amount": 98,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:06.897Z",
+        "id": 10
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605200010",
+        "customer_phone": "13850363006",
+        "total_amount": 68,
+        "status": "completed",
+        "created_at": "2026-05-20T01:35:06.898Z",
+        "id": 11
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606050011",
+        "customer_phone": "13805427838",
+        "total_amount": 28,
+        "status": "completed",
+        "created_at": "2026-06-05T01:35:06.899Z",
+        "id": 12
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606100012",
+        "customer_phone": "13839675473",
+        "total_amount": 56,
+        "status": "completed",
+        "created_at": "2026-06-10T01:35:06.900Z",
+        "id": 13
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605190013",
+        "customer_phone": "13856108276",
+        "total_amount": 56,
+        "status": "completed",
+        "created_at": "2026-05-19T01:35:06.900Z",
+        "id": 14
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606040014",
+        "customer_phone": "13877293220",
+        "total_amount": 64,
+        "status": "completed",
+        "created_at": "2026-06-04T01:35:06.901Z",
+        "id": 15
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606020015",
+        "customer_phone": "13817244793",
+        "total_amount": 50,
+        "status": "completed",
+        "created_at": "2026-06-02T01:35:06.902Z",
+        "id": 16
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606050016",
+        "customer_phone": "13824469952",
+        "total_amount": 52,
+        "status": "completed",
+        "created_at": "2026-06-05T01:35:06.903Z",
+        "id": 17
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606060017",
+        "customer_phone": "13863046764",
+        "total_amount": 123,
+        "status": "completed",
+        "created_at": "2026-06-06T01:35:06.904Z",
+        "id": 18
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605210018",
+        "customer_phone": "13807712210",
+        "total_amount": 144,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:06.905Z",
+        "id": 19
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605210019",
+        "customer_phone": "13828235760",
+        "total_amount": 28,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:06.906Z",
+        "id": 20
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605290020",
+        "customer_phone": "13873001482",
+        "total_amount": 78,
+        "status": "completed",
+        "created_at": "2026-05-29T01:35:06.907Z",
+        "id": 21
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605240021",
+        "customer_phone": "13856391154",
+        "total_amount": 22,
+        "status": "completed",
+        "created_at": "2026-05-24T01:35:06.908Z",
+        "id": 22
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605310022",
+        "customer_phone": "13899695204",
+        "total_amount": 110,
+        "status": "completed",
+        "created_at": "2026-05-31T01:35:06.908Z",
+        "id": 23
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606120023",
+        "customer_phone": "13859837177",
+        "total_amount": 176,
+        "status": "completed",
+        "created_at": "2026-06-12T01:35:06.910Z",
+        "id": 24
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605210024",
+        "customer_phone": "13882517946",
+        "total_amount": 135,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:06.911Z",
+        "id": 25
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605260025",
+        "customer_phone": "13885390674",
+        "total_amount": 117,
+        "status": "completed",
+        "created_at": "2026-05-26T01:35:06.912Z",
+        "id": 26
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605270026",
+        "customer_phone": "13808806599",
+        "total_amount": 100,
+        "status": "completed",
+        "created_at": "2026-05-27T01:35:06.915Z",
+        "id": 27
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605230027",
+        "customer_phone": "13813124557",
+        "total_amount": 38,
+        "status": "completed",
+        "created_at": "2026-05-23T01:35:06.916Z",
+        "id": 28
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606050028",
+        "customer_phone": "13897408095",
+        "total_amount": 76,
+        "status": "completed",
+        "created_at": "2026-06-05T01:35:06.916Z",
+        "id": 29
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606110029",
+        "customer_phone": "13872520155",
+        "total_amount": 22,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.917Z",
+        "id": 30
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606170030",
+        "customer_phone": "13820443672",
+        "total_amount": 108,
+        "status": "completed",
+        "created_at": "2026-06-17T01:35:06.918Z",
+        "id": 31
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606120031",
+        "customer_phone": "13851747364",
+        "total_amount": 82,
+        "status": "completed",
+        "created_at": "2026-06-12T01:35:06.919Z",
+        "id": 32
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606040032",
+        "customer_phone": "13847825433",
+        "total_amount": 136,
+        "status": "completed",
+        "created_at": "2026-06-04T01:35:06.920Z",
+        "id": 33
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606020033",
+        "customer_phone": "13824932969",
+        "total_amount": 75,
+        "status": "completed",
+        "created_at": "2026-06-02T01:35:06.922Z",
+        "id": 34
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606110034",
+        "customer_phone": "13892250075",
+        "total_amount": 88,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.923Z",
+        "id": 35
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606040035",
+        "customer_phone": "13872031648",
+        "total_amount": 22,
+        "status": "completed",
+        "created_at": "2026-06-04T01:35:06.924Z",
+        "id": 36
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606130036",
+        "customer_phone": "13804730714",
+        "total_amount": 66,
+        "status": "completed",
+        "created_at": "2026-06-13T01:35:06.925Z",
+        "id": 37
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606110037",
+        "customer_phone": "13854254576",
+        "total_amount": 72,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.926Z",
+        "id": 38
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605310038",
+        "customer_phone": "13872939115",
+        "total_amount": 91,
+        "status": "completed",
+        "created_at": "2026-05-31T01:35:06.928Z",
+        "id": 39
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605300039",
+        "customer_phone": "13800631457",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-05-30T01:35:06.929Z",
+        "id": 40
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606110040",
+        "customer_phone": "13881436646",
+        "total_amount": 180,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.930Z",
+        "id": 41
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606010041",
+        "customer_phone": "13861591761",
+        "total_amount": 156,
+        "status": "completed",
+        "created_at": "2026-06-01T01:35:06.931Z",
+        "id": 42
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605290042",
+        "customer_phone": "13840090706",
+        "total_amount": 84,
+        "status": "completed",
+        "created_at": "2026-05-29T01:35:06.933Z",
+        "id": 43
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605230043",
+        "customer_phone": "13867258075",
+        "total_amount": 104,
+        "status": "completed",
+        "created_at": "2026-05-23T01:35:06.936Z",
+        "id": 44
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605300044",
+        "customer_phone": "13897151532",
+        "total_amount": 56,
+        "status": "completed",
+        "created_at": "2026-05-30T01:35:06.937Z",
+        "id": 45
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605260045",
+        "customer_phone": "13833797811",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-05-26T01:35:06.938Z",
+        "id": 46
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606150046",
+        "customer_phone": "13890979491",
+        "total_amount": 106,
+        "status": "completed",
+        "created_at": "2026-06-15T01:35:06.939Z",
+        "id": 47
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606030047",
+        "customer_phone": "13809706233",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-06-03T01:35:06.941Z",
+        "id": 48
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606040048",
+        "customer_phone": "13842274308",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-06-04T01:35:06.942Z",
+        "id": 49
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606110049",
+        "customer_phone": "13897202855",
+        "total_amount": 114,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.943Z",
+        "id": 50
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605270050",
+        "customer_phone": "13852523450",
+        "total_amount": 67,
+        "status": "completed",
+        "created_at": "2026-05-27T01:35:06.944Z",
+        "id": 51
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605260051",
+        "customer_phone": "13845978866",
+        "total_amount": 120,
+        "status": "completed",
+        "created_at": "2026-05-26T01:35:06.946Z",
+        "id": 52
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606110052",
+        "customer_phone": "13817920201",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.947Z",
+        "id": 53
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606060053",
+        "customer_phone": "13863946937",
+        "total_amount": 108,
+        "status": "completed",
+        "created_at": "2026-06-06T01:35:06.948Z",
+        "id": 54
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606170054",
+        "customer_phone": "13865967161",
+        "total_amount": 28,
+        "status": "completed",
+        "created_at": "2026-06-17T01:35:06.950Z",
+        "id": 55
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606020055",
+        "customer_phone": "13814064594",
+        "total_amount": 85,
+        "status": "completed",
+        "created_at": "2026-06-02T01:35:06.951Z",
+        "id": 56
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605240056",
+        "customer_phone": "13887565861",
+        "total_amount": 28,
+        "status": "completed",
+        "created_at": "2026-05-24T01:35:06.953Z",
+        "id": 57
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606090057",
+        "customer_phone": "13863737681",
+        "total_amount": 35,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:06.954Z",
+        "id": 58
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605190058",
+        "customer_phone": "13855665807",
+        "total_amount": 38,
+        "status": "completed",
+        "created_at": "2026-05-19T01:35:06.955Z",
+        "id": 59
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606140059",
+        "customer_phone": "13861531724",
+        "total_amount": 84,
+        "status": "completed",
+        "created_at": "2026-06-14T01:35:06.956Z",
+        "id": 60
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606030060",
+        "customer_phone": "13816583444",
+        "total_amount": 70,
+        "status": "completed",
+        "created_at": "2026-06-03T01:35:06.958Z",
+        "id": 61
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605220061",
+        "customer_phone": "13856122507",
+        "total_amount": 104,
+        "status": "completed",
+        "created_at": "2026-05-22T01:35:06.959Z",
+        "id": 62
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606140062",
+        "customer_phone": "13816455645",
+        "total_amount": 63,
+        "status": "completed",
+        "created_at": "2026-06-14T01:35:06.961Z",
+        "id": 63
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605210063",
+        "customer_phone": "13853712434",
+        "total_amount": 98,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:06.963Z",
+        "id": 64
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606100064",
+        "customer_phone": "13839973440",
+        "total_amount": 54,
+        "status": "completed",
+        "created_at": "2026-06-10T01:35:06.964Z",
+        "id": 65
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606090065",
+        "customer_phone": "13830768491",
+        "total_amount": 130,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:06.966Z",
+        "id": 66
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606070066",
+        "customer_phone": "13801335579",
+        "total_amount": 100,
+        "status": "completed",
+        "created_at": "2026-06-07T01:35:06.968Z",
+        "id": 67
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606060067",
+        "customer_phone": "13862724164",
+        "total_amount": 53,
+        "status": "completed",
+        "created_at": "2026-06-06T01:35:06.970Z",
+        "id": 68
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606090068",
+        "customer_phone": "13863755113",
+        "total_amount": 28,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:06.971Z",
+        "id": 69
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605260069",
+        "customer_phone": "13898356858",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-05-26T01:35:06.973Z",
+        "id": 70
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605230070",
+        "customer_phone": "13849746271",
+        "total_amount": 196,
+        "status": "completed",
+        "created_at": "2026-05-23T01:35:06.974Z",
+        "id": 71
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606040071",
+        "customer_phone": "13827192916",
+        "total_amount": 190,
+        "status": "completed",
+        "created_at": "2026-06-04T01:35:06.976Z",
+        "id": 72
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605260072",
+        "customer_phone": "13881278079",
+        "total_amount": 38,
+        "status": "completed",
+        "created_at": "2026-05-26T01:35:06.978Z",
+        "id": 73
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606050073",
+        "customer_phone": "13800876280",
+        "total_amount": 150,
+        "status": "completed",
+        "created_at": "2026-06-05T01:35:06.979Z",
+        "id": 74
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606160074",
+        "customer_phone": "13843288467",
+        "total_amount": 89,
+        "status": "completed",
+        "created_at": "2026-06-16T01:35:06.982Z",
+        "id": 75
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606170075",
+        "customer_phone": "13899418215",
+        "total_amount": 138,
+        "status": "completed",
+        "created_at": "2026-06-17T01:35:06.984Z",
+        "id": 76
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605220076",
+        "customer_phone": "13861072035",
+        "total_amount": 100,
+        "status": "completed",
+        "created_at": "2026-05-22T01:35:06.987Z",
+        "id": 77
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605270077",
+        "customer_phone": "13817128696",
+        "total_amount": 56,
+        "status": "completed",
+        "created_at": "2026-05-27T01:35:06.988Z",
+        "id": 78
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606110078",
+        "customer_phone": "13816500918",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.990Z",
+        "id": 79
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606170079",
+        "customer_phone": "13866378916",
+        "total_amount": 68,
+        "status": "completed",
+        "created_at": "2026-06-17T01:35:06.992Z",
+        "id": 80
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606150080",
+        "customer_phone": "13810659776",
+        "total_amount": 38,
+        "status": "completed",
+        "created_at": "2026-06-15T01:35:06.993Z",
+        "id": 81
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605210081",
+        "customer_phone": "13885216937",
+        "total_amount": 140,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:06.995Z",
+        "id": 82
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606110082",
+        "customer_phone": "13895525497",
+        "total_amount": 167,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:06.997Z",
+        "id": 83
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606040083",
+        "customer_phone": "13811113517",
+        "total_amount": 75,
+        "status": "completed",
+        "created_at": "2026-06-04T01:35:06.999Z",
+        "id": 84
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606010084",
+        "customer_phone": "13854933269",
+        "total_amount": 172,
+        "status": "completed",
+        "created_at": "2026-06-01T01:35:07.002Z",
+        "id": 85
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606100085",
+        "customer_phone": "13874072212",
+        "total_amount": 137,
+        "status": "completed",
+        "created_at": "2026-06-10T01:35:07.004Z",
+        "id": 86
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606170086",
+        "customer_phone": "13806327998",
+        "total_amount": 108,
+        "status": "completed",
+        "created_at": "2026-06-17T01:35:07.007Z",
+        "id": 87
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606100087",
+        "customer_phone": "13817100647",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-06-10T01:35:07.010Z",
+        "id": 88
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605250088",
+        "customer_phone": "13881379132",
+        "total_amount": 30,
+        "status": "completed",
+        "created_at": "2026-05-25T01:35:07.013Z",
+        "id": 89
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605270089",
+        "customer_phone": "13857818161",
+        "total_amount": 58,
+        "status": "completed",
+        "created_at": "2026-05-27T01:35:07.014Z",
+        "id": 90
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606160090",
+        "customer_phone": "13834001727",
+        "total_amount": 116,
+        "status": "completed",
+        "created_at": "2026-06-16T01:35:07.017Z",
+        "id": 91
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606090091",
+        "customer_phone": "13897266446",
+        "total_amount": 70,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:07.020Z",
+        "id": 92
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605290092",
+        "customer_phone": "13848012201",
+        "total_amount": 95,
+        "status": "completed",
+        "created_at": "2026-05-29T01:35:07.021Z",
+        "id": 93
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605300093",
+        "customer_phone": "13871343977",
+        "total_amount": 22,
+        "status": "completed",
+        "created_at": "2026-05-30T01:35:07.024Z",
+        "id": 94
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605210094",
+        "customer_phone": "13816577002",
+        "total_amount": 140,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:07.026Z",
+        "id": 95
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605310095",
+        "customer_phone": "13878460862",
+        "total_amount": 68,
+        "status": "completed",
+        "created_at": "2026-05-31T01:35:07.030Z",
+        "id": 96
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606010096",
+        "customer_phone": "13868441858",
+        "total_amount": 94,
+        "status": "completed",
+        "created_at": "2026-06-01T01:35:07.033Z",
+        "id": 97
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606130097",
+        "customer_phone": "13899780063",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-06-13T01:35:07.035Z",
+        "id": 98
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605210098",
+        "customer_phone": "13867473317",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-05-21T01:35:07.038Z",
+        "id": 99
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606060099",
+        "customer_phone": "13898477146",
+        "total_amount": 62,
+        "status": "completed",
+        "created_at": "2026-06-06T01:35:07.040Z",
+        "id": 100
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606130100",
+        "customer_phone": "13856950993",
+        "total_amount": 67,
+        "status": "completed",
+        "created_at": "2026-06-13T01:35:07.043Z",
+        "id": 101
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606110101",
+        "customer_phone": "13829990806",
+        "total_amount": 158,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:07.045Z",
+        "id": 102
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606070102",
+        "customer_phone": "13852402958",
+        "total_amount": 70,
+        "status": "completed",
+        "created_at": "2026-06-07T01:35:07.048Z",
+        "id": 103
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605190103",
+        "customer_phone": "13821166580",
+        "total_amount": 114,
+        "status": "completed",
+        "created_at": "2026-05-19T01:35:07.050Z",
+        "id": 104
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606090104",
+        "customer_phone": "13812226957",
+        "total_amount": 44,
+        "status": "completed",
+        "created_at": "2026-06-09T01:35:07.053Z",
+        "id": 105
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606110105",
+        "customer_phone": "13870938908",
+        "total_amount": 76,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:07.055Z",
+        "id": 106
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606010106",
+        "customer_phone": "13812946269",
+        "total_amount": 100,
+        "status": "completed",
+        "created_at": "2026-06-01T01:35:07.056Z",
+        "id": 107
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606080107",
+        "customer_phone": "13871298444",
+        "total_amount": 158,
+        "status": "completed",
+        "created_at": "2026-06-08T01:35:07.059Z",
+        "id": 108
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605220108",
+        "customer_phone": "13887195571",
+        "total_amount": 100,
+        "status": "completed",
+        "created_at": "2026-05-22T01:35:07.063Z",
+        "id": 109
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605300109",
+        "customer_phone": "13886496636",
+        "total_amount": 54,
+        "status": "completed",
+        "created_at": "2026-05-30T01:35:07.066Z",
+        "id": 110
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202605310110",
+        "customer_phone": "13871450749",
+        "total_amount": 59,
+        "status": "completed",
+        "created_at": "2026-05-31T01:35:07.068Z",
+        "id": 111
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606030111",
+        "customer_phone": "13887678896",
+        "total_amount": 32,
+        "status": "completed",
+        "created_at": "2026-06-03T01:35:07.071Z",
+        "id": 112
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202605270112",
+        "customer_phone": "13846116829",
+        "total_amount": 22,
+        "status": "completed",
+        "created_at": "2026-05-27T01:35:07.073Z",
+        "id": 113
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202606110113",
+        "customer_phone": "13899522114",
+        "total_amount": 118,
+        "status": "completed",
+        "created_at": "2026-06-11T01:35:07.075Z",
+        "id": 114
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606070114",
+        "customer_phone": "13823027016",
+        "total_amount": 146,
+        "status": "completed",
+        "created_at": "2026-06-07T01:35:07.078Z",
+        "id": 115
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202605220115",
+        "customer_phone": "13840846472",
+        "total_amount": 60,
+        "status": "completed",
+        "created_at": "2026-05-22T01:35:07.081Z",
+        "id": 116
+      },
+      {
+        "store_id": 1,
+        "order_no": "ORD1202606080116",
+        "customer_phone": "13889768732",
+        "total_amount": 56,
+        "status": "completed",
+        "created_at": "2026-06-08T01:35:07.083Z",
+        "id": 117
+      },
+      {
+        "store_id": 2,
+        "order_no": "ORD2202605250117",
+        "customer_phone": "13824185601",
+        "total_amount": 90,
+        "status": "completed",
+        "created_at": "2026-05-25T01:35:07.085Z",
+        "id": 118
+      },
+      {
+        "store_id": 3,
+        "order_no": "ORD3202606070118",
+        "customer_phone": "13850000363",
+        "total_amount": 71,
+        "status": "completed",
+        "created_at": "2026-06-07T01:35:07.087Z",
+        "id": 119
+      },
+      {
+        "store_id": 4,
+        "order_no": "ORD4202606150119",
+        "customer_phone": "13888868063",
+        "total_amount": 100,
+        "status": "completed",
+        "created_at": "2026-06-15T01:35:07.091Z",
+        "id": 120
+      }
+    ],
+    "order_items": [
+      {
+        "order_id": 1,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 1
+      },
+      {
+        "order_id": 1,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 2
+      },
+      {
+        "order_id": 2,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 3
+      },
+      {
+        "order_id": 2,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 4
+      },
+      {
+        "order_id": 2,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 5
+      },
+      {
+        "order_id": 3,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 6
+      },
+      {
+        "order_id": 3,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 7
+      },
+      {
+        "order_id": 4,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 8
+      },
+      {
+        "order_id": 5,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 9
+      },
+      {
+        "order_id": 5,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 10
+      },
+      {
+        "order_id": 6,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 11
+      },
+      {
+        "order_id": 6,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 12
+      },
+      {
+        "order_id": 6,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 13
+      },
+      {
+        "order_id": 7,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 14
+      },
+      {
+        "order_id": 8,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 15
+      },
+      {
+        "order_id": 8,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 16
+      },
+      {
+        "order_id": 9,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 17
+      },
+      {
+        "order_id": 10,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 18
+      },
+      {
+        "order_id": 10,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 19
+      },
+      {
+        "order_id": 10,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 20
+      },
+      {
+        "order_id": 11,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 21
+      },
+      {
+        "order_id": 11,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 22
+      },
+      {
+        "order_id": 12,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 23
+      },
+      {
+        "order_id": 13,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 24
+      },
+      {
+        "order_id": 14,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 25
+      },
+      {
+        "order_id": 15,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 26
+      },
+      {
+        "order_id": 16,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 27
+      },
+      {
+        "order_id": 16,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 28
+      },
+      {
+        "order_id": 17,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 29
+      },
+      {
+        "order_id": 17,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 30
+      },
+      {
+        "order_id": 18,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 31
+      },
+      {
+        "order_id": 18,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 32
+      },
+      {
+        "order_id": 18,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 33
+      },
+      {
+        "order_id": 19,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 34
+      },
+      {
+        "order_id": 19,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 35
+      },
+      {
+        "order_id": 19,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 36
+      },
+      {
+        "order_id": 20,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 37
+      },
+      {
+        "order_id": 21,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 38
+      },
+      {
+        "order_id": 21,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 39
+      },
+      {
+        "order_id": 22,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 40
+      },
+      {
+        "order_id": 23,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 41
+      },
+      {
+        "order_id": 23,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 42
+      },
+      {
+        "order_id": 23,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 43
+      },
+      {
+        "order_id": 24,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 44
+      },
+      {
+        "order_id": 24,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 45
+      },
+      {
+        "order_id": 24,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 46
+      },
+      {
+        "order_id": 25,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 47
+      },
+      {
+        "order_id": 25,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 48
+      },
+      {
+        "order_id": 25,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 49
+      },
+      {
+        "order_id": 26,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 50
+      },
+      {
+        "order_id": 26,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 51
+      },
+      {
+        "order_id": 26,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 52
+      },
+      {
+        "order_id": 27,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 53
+      },
+      {
+        "order_id": 27,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 54
+      },
+      {
+        "order_id": 28,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 55
+      },
+      {
+        "order_id": 29,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 56
+      },
+      {
+        "order_id": 29,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 57
+      },
+      {
+        "order_id": 30,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 58
+      },
+      {
+        "order_id": 31,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 59
+      },
+      {
+        "order_id": 31,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 60
+      },
+      {
+        "order_id": 32,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 61
+      },
+      {
+        "order_id": 32,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 62
+      },
+      {
+        "order_id": 33,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 63
+      },
+      {
+        "order_id": 33,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 64
+      },
+      {
+        "order_id": 33,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 65
+      },
+      {
+        "order_id": 34,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 66
+      },
+      {
+        "order_id": 34,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 67
+      },
+      {
+        "order_id": 35,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 68
+      },
+      {
+        "order_id": 35,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 69
+      },
+      {
+        "order_id": 36,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 70
+      },
+      {
+        "order_id": 37,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 71
+      },
+      {
+        "order_id": 37,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 72
+      },
+      {
+        "order_id": 38,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 73
+      },
+      {
+        "order_id": 38,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 74
+      },
+      {
+        "order_id": 38,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 75
+      },
+      {
+        "order_id": 39,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 76
+      },
+      {
+        "order_id": 39,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 77
+      },
+      {
+        "order_id": 40,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 78
+      },
+      {
+        "order_id": 41,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 79
+      },
+      {
+        "order_id": 41,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 80
+      },
+      {
+        "order_id": 41,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 81
+      },
+      {
+        "order_id": 42,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 82
+      },
+      {
+        "order_id": 42,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 83
+      },
+      {
+        "order_id": 42,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 84
+      },
+      {
+        "order_id": 43,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 85
+      },
+      {
+        "order_id": 43,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 86
+      },
+      {
+        "order_id": 43,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 87
+      },
+      {
+        "order_id": 44,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 88
+      },
+      {
+        "order_id": 44,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 89
+      },
+      {
+        "order_id": 45,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 90
+      },
+      {
+        "order_id": 46,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 91
+      },
+      {
+        "order_id": 47,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 92
+      },
+      {
+        "order_id": 47,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 93
+      },
+      {
+        "order_id": 47,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 94
+      },
+      {
+        "order_id": 48,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 95
+      },
+      {
+        "order_id": 49,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 96
+      },
+      {
+        "order_id": 50,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 97
+      },
+      {
+        "order_id": 50,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 98
+      },
+      {
+        "order_id": 51,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 99
+      },
+      {
+        "order_id": 51,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 100
+      },
+      {
+        "order_id": 52,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 101
+      },
+      {
+        "order_id": 52,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 102
+      },
+      {
+        "order_id": 52,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 103
+      },
+      {
+        "order_id": 53,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 104
+      },
+      {
+        "order_id": 54,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 105
+      },
+      {
+        "order_id": 54,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 106
+      },
+      {
+        "order_id": 55,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 107
+      },
+      {
+        "order_id": 56,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 108
+      },
+      {
+        "order_id": 56,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 109
+      },
+      {
+        "order_id": 56,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 110
+      },
+      {
+        "order_id": 57,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 111
+      },
+      {
+        "order_id": 58,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 112
+      },
+      {
+        "order_id": 59,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 113
+      },
+      {
+        "order_id": 60,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 114
+      },
+      {
+        "order_id": 60,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 115
+      },
+      {
+        "order_id": 61,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 116
+      },
+      {
+        "order_id": 61,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 117
+      },
+      {
+        "order_id": 62,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 118
+      },
+      {
+        "order_id": 62,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 119
+      },
+      {
+        "order_id": 62,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 120
+      },
+      {
+        "order_id": 63,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 121
+      },
+      {
+        "order_id": 63,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 122
+      },
+      {
+        "order_id": 64,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 123
+      },
+      {
+        "order_id": 64,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 124
+      },
+      {
+        "order_id": 65,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 125
+      },
+      {
+        "order_id": 65,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 126
+      },
+      {
+        "order_id": 66,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 127
+      },
+      {
+        "order_id": 66,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 128
+      },
+      {
+        "order_id": 66,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 129
+      },
+      {
+        "order_id": 67,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 130
+      },
+      {
+        "order_id": 67,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 131
+      },
+      {
+        "order_id": 68,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 132
+      },
+      {
+        "order_id": 68,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 133
+      },
+      {
+        "order_id": 69,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 134
+      },
+      {
+        "order_id": 70,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 135
+      },
+      {
+        "order_id": 71,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 136
+      },
+      {
+        "order_id": 71,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 137
+      },
+      {
+        "order_id": 71,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 138
+      },
+      {
+        "order_id": 72,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 139
+      },
+      {
+        "order_id": 72,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 140
+      },
+      {
+        "order_id": 72,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 141
+      },
+      {
+        "order_id": 73,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 142
+      },
+      {
+        "order_id": 74,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 143
+      },
+      {
+        "order_id": 74,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 144
+      },
+      {
+        "order_id": 74,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 145
+      },
+      {
+        "order_id": 75,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 146
+      },
+      {
+        "order_id": 75,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 147
+      },
+      {
+        "order_id": 75,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 148
+      },
+      {
+        "order_id": 76,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 149
+      },
+      {
+        "order_id": 76,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 150
+      },
+      {
+        "order_id": 76,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 151
+      },
+      {
+        "order_id": 77,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 152
+      },
+      {
+        "order_id": 77,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 153
+      },
+      {
+        "order_id": 78,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 154
+      },
+      {
+        "order_id": 78,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 155
+      },
+      {
+        "order_id": 79,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 156
+      },
+      {
+        "order_id": 80,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 157
+      },
+      {
+        "order_id": 80,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 158
+      },
+      {
+        "order_id": 81,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 159
+      },
+      {
+        "order_id": 82,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 160
+      },
+      {
+        "order_id": 82,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 161
+      },
+      {
+        "order_id": 83,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 162
+      },
+      {
+        "order_id": 83,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 163
+      },
+      {
+        "order_id": 83,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 164
+      },
+      {
+        "order_id": 84,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 165
+      },
+      {
+        "order_id": 84,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 166
+      },
+      {
+        "order_id": 84,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 167
+      },
+      {
+        "order_id": 85,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 168
+      },
+      {
+        "order_id": 85,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 169
+      },
+      {
+        "order_id": 85,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 170
+      },
+      {
+        "order_id": 86,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 171
+      },
+      {
+        "order_id": 86,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 172
+      },
+      {
+        "order_id": 86,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 173
+      },
+      {
+        "order_id": 87,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 174
+      },
+      {
+        "order_id": 87,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 175
+      },
+      {
+        "order_id": 87,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 176
+      },
+      {
+        "order_id": 88,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 177
+      },
+      {
+        "order_id": 88,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 178
+      },
+      {
+        "order_id": 89,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 179
+      },
+      {
+        "order_id": 90,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 180
+      },
+      {
+        "order_id": 90,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 181
+      },
+      {
+        "order_id": 91,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 182
+      },
+      {
+        "order_id": 91,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 183
+      },
+      {
+        "order_id": 92,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 184
+      },
+      {
+        "order_id": 93,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 185
+      },
+      {
+        "order_id": 93,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 186
+      },
+      {
+        "order_id": 94,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 187
+      },
+      {
+        "order_id": 95,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 188
+      },
+      {
+        "order_id": 95,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 189
+      },
+      {
+        "order_id": 95,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 190
+      },
+      {
+        "order_id": 96,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 191
+      },
+      {
+        "order_id": 96,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 192
+      },
+      {
+        "order_id": 97,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 193
+      },
+      {
+        "order_id": 97,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 194
+      },
+      {
+        "order_id": 98,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 195
+      },
+      {
+        "order_id": 98,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 196
+      },
+      {
+        "order_id": 99,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 197
+      },
+      {
+        "order_id": 99,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 198
+      },
+      {
+        "order_id": 100,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 199
+      },
+      {
+        "order_id": 100,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 200
+      },
+      {
+        "order_id": 101,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 1,
+        "unit_price": 35,
+        "subtotal": 35,
+        "id": 201
+      },
+      {
+        "order_id": 101,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 202
+      },
+      {
+        "order_id": 102,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 203
+      },
+      {
+        "order_id": 102,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 204
+      },
+      {
+        "order_id": 102,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 205
+      },
+      {
+        "order_id": 103,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 206
+      },
+      {
+        "order_id": 104,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 207
+      },
+      {
+        "order_id": 104,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 208
+      },
+      {
+        "order_id": 104,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 209
+      },
+      {
+        "order_id": 105,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 210
+      },
+      {
+        "order_id": 106,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 211
+      },
+      {
+        "order_id": 107,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 212
+      },
+      {
+        "order_id": 107,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 213
+      },
+      {
+        "order_id": 108,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 2,
+        "unit_price": 32,
+        "subtotal": 64,
+        "id": 214
+      },
+      {
+        "order_id": 108,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 215
+      },
+      {
+        "order_id": 108,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 1,
+        "unit_price": 38,
+        "subtotal": 38,
+        "id": 216
+      },
+      {
+        "order_id": 109,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 217
+      },
+      {
+        "order_id": 109,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 218
+      },
+      {
+        "order_id": 109,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 219
+      },
+      {
+        "order_id": 110,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 220
+      },
+      {
+        "order_id": 110,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 221
+      },
+      {
+        "order_id": 111,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 222
+      },
+      {
+        "order_id": 111,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 223
+      },
+      {
+        "order_id": 112,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 224
+      },
+      {
+        "order_id": 113,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 1,
+        "unit_price": 22,
+        "subtotal": 22,
+        "id": 225
+      },
+      {
+        "order_id": 114,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 1,
+        "unit_price": 30,
+        "subtotal": 30,
+        "id": 226
+      },
+      {
+        "order_id": 114,
+        "product_id": 4,
+        "product_name": "焦糖玛奇朵",
+        "quantity": 1,
+        "unit_price": 32,
+        "subtotal": 32,
+        "id": 227
+      },
+      {
+        "order_id": 114,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 228
+      },
+      {
+        "order_id": 115,
+        "product_id": 7,
+        "product_name": "提拉米苏",
+        "quantity": 2,
+        "unit_price": 38,
+        "subtotal": 76,
+        "id": 229
+      },
+      {
+        "order_id": 115,
+        "product_id": 6,
+        "product_name": "芝士蛋糕",
+        "quantity": 2,
+        "unit_price": 35,
+        "subtotal": 70,
+        "id": 230
+      },
+      {
+        "order_id": 116,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 231
+      },
+      {
+        "order_id": 117,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 232
+      },
+      {
+        "order_id": 118,
+        "product_id": 5,
+        "product_name": "抹茶拿铁",
+        "quantity": 2,
+        "unit_price": 30,
+        "subtotal": 60,
+        "id": 233
+      },
+      {
+        "order_id": 118,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 2,
+        "unit_price": 15,
+        "subtotal": 30,
+        "id": 234
+      },
+      {
+        "order_id": 119,
+        "product_id": 8,
+        "product_name": "可颂面包",
+        "quantity": 1,
+        "unit_price": 15,
+        "subtotal": 15,
+        "id": 235
+      },
+      {
+        "order_id": 119,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 236
+      },
+      {
+        "order_id": 119,
+        "product_id": 2,
+        "product_name": "拿铁咖啡",
+        "quantity": 1,
+        "unit_price": 28,
+        "subtotal": 28,
+        "id": 237
+      },
+      {
+        "order_id": 120,
+        "product_id": 1,
+        "product_name": "经典美式咖啡",
+        "quantity": 2,
+        "unit_price": 22,
+        "subtotal": 44,
+        "id": 238
+      },
+      {
+        "order_id": 120,
+        "product_id": 3,
+        "product_name": "卡布奇诺",
+        "quantity": 2,
+        "unit_price": 28,
+        "subtotal": 56,
+        "id": 239
+      }
+    ],
+    "transfer_requests": [],
+    "transfer_records": [],
+    "announcements": [
+      {
+        "title": "系统上线通知",
+        "content": "欢迎使用多门店连锁品牌管理系统，请各门店管理员熟悉系统操作。如有问题请联系总部。",
+        "target_type": "all",
+        "created_by": 1,
+        "id": 1
+      }
+    ],
+    "announcement_targets": [
+      {
+        "announcement_id": 1,
+        "store_id": 1,
+        "id": 1
+      },
+      {
+        "announcement_id": 1,
+        "store_id": 2,
+        "id": 2
+      },
+      {
+        "announcement_id": 1,
+        "store_id": 3,
+        "id": 3
+      },
+      {
+        "announcement_id": 1,
+        "store_id": 4,
+        "id": 4
+      }
+    ]
+  },
+  "counters": {
+    "users": 5,
+    "products": 8,
+    "stores": 4,
+    "store_products": 32,
+    "inventory": 32,
+    "orders": 120,
+    "order_items": 239,
+    "announcements": 1,
+    "announcement_targets": 4
+  }
+}
